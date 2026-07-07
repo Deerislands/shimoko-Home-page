@@ -1,6 +1,6 @@
-const GOOGLE_FORM_URL = "https://forms.gle/ここにGoogleフォームURL";
-const LINE_URL = "https://lin.ee/ここに公式LINEのURL";
-const CONTACT_EMAIL = "example@example.com";
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdrOeyn2Qs2XRCUYmFou9hsRS-mtt6REsbiV92EFtip7uGDPA/viewform?usp=dialog";
+const LINE_URL = "https://lin.ee/6vQwtaH";
+const CONTACT_EMAIL = "kouitigg@gmail.com";
 
 const eventDates = ["2026年7月30日", "2026年7月31日", "2026年8月1日"];
 
@@ -13,7 +13,7 @@ const overviewItems = [
   },
   { label: "対象", value: "小学生" },
   { label: "参加費", value: "無料" },
-  { label: "定員", value: "各コース15名程度まで" },
+  { label: "定員", value: "各コース10名程度まで" },
   {
     label: "申込方法",
     value: "下記のGoogleフォームよりお申し込みください。定員を超えた場合は、抽選となる場合があります。",
